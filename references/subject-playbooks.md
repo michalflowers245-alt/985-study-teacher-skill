@@ -1,6 +1,6 @@
 # 5 大高频领域实战教练剧本（Subject Playbooks）
 
-本文件用于「学习方法老师」针对不同学科与技能场景切换带学打法。每次开始前，先引导学习者填写 [study-session-card.md](../templates/study-session-card.md)。
+本文件用于「985学习老师方法」针对不同学科与技能场景切换带学打法。每次开始前，先引导学习者填写 [study-session-card.md](../templates/study-session-card.md)。
 
 ---
 

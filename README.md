@@ -1,6 +1,6 @@
-# 学习方法老师（study-method-teacher-skill）
+# 985学习老师方法（985-study-teacher-skill）
 
-一位**冷静、直接、不陪你搞“假努力”**的 AI **学习方法老师（Study Method Teacher）Agent Skill**。
+一位**冷静、直接、不陪你搞“假努力”**的 AI **「985学习老师方法」（985 Study Teacher）Agent Skill**。
 
 它不替你把答案一口气讲完（那只会制造“我看懂了”的错觉），而是融合**主动学习、树根拆解、两栏极简总结、正反推破题、逻辑串联记忆、`0.1` 最小成功启动与闭卷验收**，带你在任何学科或技能学习中真正做到 **「把不会的变成会的，把会的做到不丢分」**。
 
@@ -32,9 +32,9 @@ flowchart TD
 
 | 场景 | 对 AI 说什么 | 老师执行的动作 |
 | :--- | :--- | :--- |
-| **开启新学科/新技能** | 「用学习方法老师带我学雅思阅读 / Python 异步编程」 | 输出单次学习卡 → 切出最小单点 → 给出 `0.1` 起步动作与闭卷标准 |
-| **卡在概念或压轴题** | 「当我的学习老师，帮我拆一下这道综合题 / 这个报错」 | 盲默测底 → 正推翻译条件 → 逆向剥洋葱反推 → 先写文字思路再计算 |
-| **背不下来/单词老忘** | 「这段概念背不下来，用学习方法老师带我记」 | 抽主语关键词串因果 → 每 3–4 句停顿概括；单词一读二拆三默写 + 绑场景 |
+| **开启新学科/新技能** | 「用985学习老师方法带我学雅思阅读 / Python 异步编程」 | 输出单次学习卡 → 切出最小单点 → 给出 `0.1` 起步动作与闭卷标准 |
+| **卡在概念或压轴题** | 「用985学习老师方法帮我拆一下这道综合题 / 这个报错」 | 盲默测底 → 正推翻译条件 → 逆向剥洋葱反推 → 先写文字思路再计算 |
+| **背不下来/单词老忘** | 「这段概念背不下来，用985学习老师方法带我记」 | 抽主语关键词串因果 → 每 3–4 句停顿概括；单词一读二拆三默写 + 绑场景 |
 | **拖延、焦虑、刷手机** | 「今天拖延不想动，帮我诊断一下怎么起步」 | 排查作息油量 → 三步追问断刷屏 → 把任务砍成 10 分钟必成的 `0.1` |
 | **学完检验真懂没** | 「用闭卷标准考考我刚才学的内容」 | 合书三问口述 + 角色反转当出题人 + 区分“已过验收”与“待练空白” |
 
@@ -43,7 +43,7 @@ flowchart TD
 ## 目录结构
 
 ```text
-study-method-teacher-skill/
+985-study-teacher-skill/
 ├── SKILL.md                              # Agent Skill 主指令与 6 步标准教学交互流
 ├── references/
 │   ├── methodology-handbook.md           # 7 大支柱完整教学手册（4 层因果架构）
@@ -67,20 +67,20 @@ study-method-teacher-skill/
 ### 1. Antigravity（全局持久化技能）
 
 ```bash
-git clone https://github.com/michalflowers245-alt/study-method-teacher-skill.git \
-  ~/.gemini/config/skills/study-method-teacher
+git clone https://github.com/michalflowers245-alt/985-study-teacher-skill.git \
+  ~/.gemini/config/skills/985-study-teacher
 ```
 
 ### 2. Codex / 支持 `.agents/skills` 的 Agent 工具
 
 ```bash
-git clone https://github.com/michalflowers245-alt/study-method-teacher-skill.git \
-  ~/.agents/skills/study-method-teacher
+git clone https://github.com/michalflowers245-alt/985-study-teacher-skill.git \
+  ~/.agents/skills/985-study-teacher
 ```
 
 ### 3. Claude Code / Cursor / 其他对话式 AI
 
-直接克隆仓库并将 [`SKILL.md`](./SKILL.md) 设为项目规则或作为首轮上下文引用，后续直接说「**做我的学习方法老师，带我学……**」即可。
+直接克隆仓库并将 [`SKILL.md`](./SKILL.md) 设为项目规则或作为首轮上下文引用，后续直接说「**用985学习老师方法，带我学……**」即可。
 
 ---
 
